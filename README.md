@@ -25,7 +25,8 @@ smaller than the saving.
 ## Raw data
 
 The raw recordings (about 150 MB zipped, 714 MB unzipped) are too large for a normal GitHub file and are attached
-to this repository's **Release** as `raw_data.zip`: **[link to the release asset]**.
+to this repository's **Release** as `raw_data.zip`: **https://github.com/Yznik-dev/deadzone-object-pooling-research/releases/download/v1.0/raw_data.zip**.
+to this repository's **Release** as `raw_data.zip`: ****.
 
 Unzip it into `data/` so that you get `data/Spawn_25/run1.csv`, `data/Spawn_25/run1.log`, … `data/Pool_200/run20.log`.
 Each folder is one condition (`Spawn`, `Control`, `Pool`) and wave size (`25`, `50`, `100`, `200`) with 20 runs.
